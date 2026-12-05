@@ -1,0 +1,10 @@
+# Runtime dependencies of the fraud scoring Lambda (serverless/lambda_function.py).
+# Versions are pinned to the ones the model was validated with. scikit-learn must match the version
+# that wrote models/fraud_model.joblib (1.7.1); the Lambda refuses to start on a mismatch.
+# Build the layer for the Lambda runtime's Python version and CPU architecture (wheels only).
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.7.1
+scipy==1.18.1
+threadpoolctl==3.8.0

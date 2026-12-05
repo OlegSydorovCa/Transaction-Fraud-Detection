@@ -1,0 +1,27 @@
+[
+  {
+    "name": "1 clear fraud",
+    "actually": "fraud",
+    "transaction": {"amt": 780.52, "category": "misc_net", "trans_date_trans_time": "2020-06-21 22:32:22", "dob": "1958-09-10", "lat": 42.5545, "long": -90.3508, "merch_lat": 42.461127, "merch_long": -91.147148}
+  },
+  {
+    "name": "2 borderline fraud",
+    "actually": "fraud",
+    "transaction": {"amt": 967.86, "category": "shopping_net", "trans_date_trans_time": "2020-06-22 04:58:25", "dob": "1986-05-07", "lat": 27.633, "long": -80.4031, "merch_lat": 28.218323, "merch_long": -80.97967}
+  },
+  {
+    "name": "3 hard-to-catch fraud",
+    "actually": "fraud",
+    "transaction": {"amt": 832.92, "category": "shopping_net", "trans_date_trans_time": "2020-08-21 07:19:42", "dob": "1973-04-06", "lat": 41.6611, "long": -73.0449, "merch_lat": 41.409829, "merch_long": -72.356675}
+  },
+  {
+    "name": "4 legit but suspicious",
+    "actually": "legit",
+    "transaction": {"amt": 409.89, "category": "entertainment", "trans_date_trans_time": "2020-06-22 04:21:39", "dob": "1929-04-22", "lat": 36.2245, "long": -79.8901, "merch_lat": 36.882037, "merch_long": -80.517876}
+  },
+  {
+    "name": "5 normal purchase",
+    "actually": "legit",
+    "transaction": {"amt": 29.84, "category": "personal_care", "trans_date_trans_time": "2020-06-21 12:14:33", "dob": "1990-01-17", "lat": 40.3207, "long": -110.436, "merch_lat": 39.450498, "merch_long": -109.960431}
+  }
+]
